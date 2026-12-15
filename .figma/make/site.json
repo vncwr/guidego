@@ -1,0 +1,10 @@
+{
+  "description": "Helps tourists discover nearby destinations, get AI-driven travel recommendations, find and book local tour guides, and manage bookings with ease.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

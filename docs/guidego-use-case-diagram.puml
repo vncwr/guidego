@@ -1,0 +1,249 @@
+@startuml
+title GuideGo MVP — Complete Use-Case Diagram
+
+top to bottom direction
+skinparam monochrome true
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam packageStyle rectangle
+skinparam usecase {
+  BackgroundColor white
+  BorderColor black
+  ArrowColor black
+}
+skinparam actor {
+  BackgroundColor white
+  BorderColor black
+}
+
+actor "Tourist / Visitor" as Tourist
+actor "Local Guide" as Guide
+actor "Google Sign-In\n(Simulated)" as Google
+actor "GuideGo AI Service\n(Simulated)" as AIService
+actor "Map / Location Service\n(Simulated)" as MapService
+
+rectangle "GuideGo MVP" {
+  package "Account and Session" {
+    usecase "Access GuideGo" as UC_Access
+    usecase "View Splash Screen" as UC_Splash
+    usecase "Register Account" as UC_Register
+    usecase "Accept Terms and Conditions" as UC_Terms
+    usecase "Log In" as UC_Login
+    usecase "Show or Hide Password" as UC_Password
+    usecase "Request Password Recovery" as UC_Recovery
+    usecase "Continue with Google" as UC_Google
+    usecase "Log Out" as UC_Logout
+    usecase "Confirm or Cancel Logout" as UC_LogoutConfirm
+  }
+
+  package "Home and Primary Navigation" {
+    usecase "Use Home Dashboard" as UC_Home
+    usecase "View Current Cantilan Location" as UC_CurrentLocation
+    usecase "Search GuideGo Content" as UC_Search
+    usecase "View Featured Destinations" as UC_Featured
+    usecase "View Recommendations" as UC_Recommendations
+    usecase "Open Category Shortcut" as UC_CategoryShortcut
+    usecase "View Notifications Indicator" as UC_Notifications
+    usecase "Navigate with Bottom Bar" as UC_Navigation
+  }
+
+  package "Tourist Spots and Destination Discovery" {
+    usecase "Explore Tourist Spots" as UC_Explore
+    usecase "Filter by All Spots, Beaches,\nIslands, Nature, Cultural, or Rivers" as UC_Filter
+    usecase "Switch List or Map View" as UC_ListMap
+    usecase "Browse Destination Cards" as UC_BrowseDestinations
+    usecase "View Destination Details" as UC_DestinationDetails
+    usecase "View Destination Photos" as UC_DestinationPhotos
+    usecase "View Location, Distance,\nand Rating" as UC_DestinationMeta
+    usecase "View Description and\nVisitor Tips" as UC_VisitorInfo
+    usecase "View Travel Time and\nRecommended Visit Time" as UC_TravelInfo
+    usecase "View Available Activities" as UC_DestinationActivities
+    usecase "View Related Food" as UC_RelatedFood
+    usecase "View Available Guides" as UC_AvailableGuides
+    usecase "Favorite a Destination" as UC_FavoriteDestination
+    usecase "Get Directions" as UC_Directions
+  }
+
+  package "Local Food and Activities" {
+    usecase "Explore Local Food" as UC_Food
+    usecase "Filter Food Categories" as UC_FoodFilter
+    usecase "View Food Details" as UC_FoodDetails
+    usecase "View Dish Price, Rating,\nand Recommended Place" as UC_FoodInfo
+    usecase "Show Food Location on Map" as UC_FoodMap
+    usecase "Explore Activities" as UC_Activities
+    usecase "Filter Activity Categories" as UC_ActivityFilter
+    usecase "View Activity Details" as UC_ActivityDetails
+    usecase "View Duration, Difficulty,\nand What to Bring" as UC_ActivityInfo
+    usecase "Find Guide for Activity" as UC_ActivityGuide
+  }
+
+  package "Map, Guides, and AI Assistance" {
+    usecase "Explore Cantilan Map" as UC_Map
+    usecase "Search the Map" as UC_MapSearch
+    usecase "Filter Map Content" as UC_MapFilter
+    usecase "View Spot, Food, Activity,\nand Guide Markers" as UC_Markers
+    usecase "View Destination Map Preview" as UC_MapPreview
+    usecase "Find Local Guides" as UC_FindGuides
+    usecase "Search and Filter Guides" as UC_GuideFilter
+    usecase "View Guide Profile" as UC_GuideProfile
+    usecase "View Verification, Rating,\nLanguages, and Specialty" as UC_GuideInfo
+    usecase "View Guide Tours and Reviews" as UC_GuideTours
+    usecase "Use GuideGo AI" as UC_AI
+    usecase "Send AI Travel Question" as UC_AIQuestion
+    usecase "Use Suggested AI Prompt" as UC_AIPrompt
+    usecase "Receive Destination, Food,\nActivity, Guide, or Itinerary Advice" as UC_AIAdvice
+    usecase "Open AI Recommendation" as UC_AIOpen
+  }
+
+  package "Booking and Guide Communication" {
+    usecase "Book a Local Guide" as UC_Book
+    usecase "Select Tour" as UC_SelectTour
+    usecase "Select Date and Time" as UC_DateTime
+    usecase "Set Number of Guests" as UC_Guests
+    usecase "Add Special Request" as UC_SpecialRequest
+    usecase "Review Price and Service Fee" as UC_Price
+    usecase "Confirm Booking" as UC_ConfirmBooking
+    usecase "View Booking Confirmation" as UC_BookingConfirmation
+    usecase "View Booking Reference\nand Tour Summary" as UC_Reference
+    usecase "Chat with Local Guide" as UC_Chat
+    usecase "Send Guide Message" as UC_SendMessage
+    usecase "Use Attachment or\nLocation Controls" as UC_Attachment
+    usecase "View Upcoming Tour in Chat" as UC_ChatTour
+    usecase "Manage My Bookings" as UC_ManageBookings
+    usecase "View Upcoming, Completed,\nor Cancelled Bookings" as UC_BookingTabs
+    usecase "View Booking Details" as UC_BookingDetails
+    usecase "Leave Review for\nCompleted Booking" as UC_Review
+  }
+
+  package "Favorites and User Profile" {
+    usecase "Manage Favorites" as UC_Favorites
+    usecase "Filter Favorite Spots, Food,\nActivities, or Guides" as UC_FavoriteFilter
+    usecase "Open Favorite Item" as UC_OpenFavorite
+    usecase "Manage User Profile" as UC_Profile
+    usecase "View Personal Information" as UC_PersonalInfo
+    usecase "Edit Profile" as UC_EditProfile
+    usecase "Open My Bookings" as UC_ProfileBookings
+    usecase "Open Favorites" as UC_ProfileFavorites
+    usecase "View Notifications" as UC_ProfileNotifications
+    usecase "Open Settings" as UC_Settings
+    usecase "Open Help and Support" as UC_Help
+    usecase "View About GuideGo\nand App Version" as UC_About
+  }
+}
+
+Tourist -- UC_Access
+Tourist -- UC_Home
+Tourist -- UC_Explore
+Tourist -- UC_Food
+Tourist -- UC_Activities
+Tourist -- UC_Map
+Tourist -- UC_FindGuides
+Tourist -- UC_AI
+Tourist -- UC_Book
+Tourist -- UC_Chat
+Tourist -- UC_ManageBookings
+Tourist -- UC_Favorites
+Tourist -- UC_Profile
+
+Guide -- UC_GuideProfile
+Guide -- UC_Book
+Guide -- UC_Chat
+Guide -- UC_ManageBookings
+
+Google -- UC_Google
+AIService -- UC_AI
+MapService -- UC_Map
+MapService -- UC_Directions
+MapService -- UC_FoodMap
+
+UC_Access ..> UC_Splash : <<include>>
+UC_Access ..> UC_Register : <<extend>>
+UC_Access ..> UC_Login : <<extend>>
+UC_Register ..> UC_Terms : <<include>>
+UC_Login ..> UC_Password : <<extend>>
+UC_Login ..> UC_Recovery : <<extend>>
+UC_Login ..> UC_Google : <<extend>>
+UC_Profile ..> UC_Logout : <<extend>>
+UC_Logout ..> UC_LogoutConfirm : <<include>>
+
+UC_Home ..> UC_CurrentLocation : <<include>>
+UC_Home ..> UC_Search : <<include>>
+UC_Home ..> UC_Featured : <<include>>
+UC_Home ..> UC_Recommendations : <<include>>
+UC_Home ..> UC_CategoryShortcut : <<include>>
+UC_Home ..> UC_Notifications : <<include>>
+UC_Home ..> UC_Navigation : <<include>>
+
+UC_Explore ..> UC_Filter : <<include>>
+UC_Explore ..> UC_ListMap : <<include>>
+UC_Explore ..> UC_BrowseDestinations : <<include>>
+UC_BrowseDestinations ..> UC_DestinationDetails : <<extend>>
+UC_DestinationDetails ..> UC_DestinationPhotos : <<include>>
+UC_DestinationDetails ..> UC_DestinationMeta : <<include>>
+UC_DestinationDetails ..> UC_VisitorInfo : <<include>>
+UC_DestinationDetails ..> UC_TravelInfo : <<include>>
+UC_DestinationDetails ..> UC_DestinationActivities : <<include>>
+UC_DestinationDetails ..> UC_RelatedFood : <<extend>>
+UC_DestinationDetails ..> UC_AvailableGuides : <<extend>>
+UC_DestinationDetails ..> UC_FavoriteDestination : <<extend>>
+UC_DestinationDetails ..> UC_Directions : <<extend>>
+
+UC_Food ..> UC_FoodFilter : <<include>>
+UC_Food ..> UC_FoodDetails : <<extend>>
+UC_FoodDetails ..> UC_FoodInfo : <<include>>
+UC_FoodDetails ..> UC_FoodMap : <<extend>>
+UC_Activities ..> UC_ActivityFilter : <<include>>
+UC_Activities ..> UC_ActivityDetails : <<extend>>
+UC_ActivityDetails ..> UC_ActivityInfo : <<include>>
+UC_ActivityDetails ..> UC_ActivityGuide : <<extend>>
+
+UC_Map ..> UC_MapSearch : <<include>>
+UC_Map ..> UC_MapFilter : <<include>>
+UC_Map ..> UC_Markers : <<include>>
+UC_Map ..> UC_MapPreview : <<extend>>
+UC_FindGuides ..> UC_GuideFilter : <<include>>
+UC_FindGuides ..> UC_GuideProfile : <<extend>>
+UC_GuideProfile ..> UC_GuideInfo : <<include>>
+UC_GuideProfile ..> UC_GuideTours : <<include>>
+UC_GuideProfile ..> UC_Book : <<extend>>
+UC_GuideProfile ..> UC_Chat : <<extend>>
+UC_AI ..> UC_AIQuestion : <<include>>
+UC_AI ..> UC_AIPrompt : <<extend>>
+UC_AI ..> UC_AIAdvice : <<include>>
+UC_AI ..> UC_AIOpen : <<extend>>
+
+UC_Book ..> UC_SelectTour : <<include>>
+UC_Book ..> UC_DateTime : <<include>>
+UC_Book ..> UC_Guests : <<include>>
+UC_Book ..> UC_SpecialRequest : <<extend>>
+UC_Book ..> UC_Price : <<include>>
+UC_Book ..> UC_ConfirmBooking : <<include>>
+UC_ConfirmBooking ..> UC_BookingConfirmation : <<include>>
+UC_BookingConfirmation ..> UC_Reference : <<include>>
+UC_BookingConfirmation ..> UC_Chat : <<extend>>
+UC_BookingConfirmation ..> UC_ManageBookings : <<extend>>
+UC_Chat ..> UC_SendMessage : <<include>>
+UC_Chat ..> UC_Attachment : <<extend>>
+UC_Chat ..> UC_ChatTour : <<include>>
+UC_ManageBookings ..> UC_BookingTabs : <<include>>
+UC_ManageBookings ..> UC_BookingDetails : <<extend>>
+UC_ManageBookings ..> UC_Review : <<extend>>
+
+UC_Favorites ..> UC_FavoriteFilter : <<include>>
+UC_Favorites ..> UC_OpenFavorite : <<extend>>
+UC_Profile ..> UC_PersonalInfo : <<include>>
+UC_Profile ..> UC_EditProfile : <<extend>>
+UC_Profile ..> UC_ProfileBookings : <<extend>>
+UC_Profile ..> UC_ProfileFavorites : <<extend>>
+UC_Profile ..> UC_ProfileNotifications : <<extend>>
+UC_Profile ..> UC_Settings : <<extend>>
+UC_Profile ..> UC_Help : <<extend>>
+UC_Profile ..> UC_About : <<extend>>
+
+note bottom
+  Prototype scope:
+  Authentication, Google sign-in, AI, maps, messaging, notifications,
+  booking persistence, and payment processing are simulated.
+end note
+
+@enduml

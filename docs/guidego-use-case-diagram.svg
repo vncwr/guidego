@@ -1,0 +1,378 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3423" viewBox="0 0 1200 3423" role="img" aria-labelledby="title desc">
+<title id="title">GuideGo MVP Complete Use-Case Diagram</title>
+<desc id="desc">Portrait, monochrome UML use-case diagram for the complete GuideGo tourism application prototype.</desc>
+<style>
+  .page { fill: #fff; }
+  .boundary, .group, .usecase, .main-usecase, .actor { fill: #fff; stroke: #000; stroke-width: 1.7; }
+  .group { stroke-width: 1.1; }
+  .main-usecase { stroke-width: 2.2; }
+  .association { fill: none; stroke: #000; stroke-width: 1.35; }
+  .include { fill: none; stroke: #000; stroke-width: 1.05; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+  text { fill: #000; font-family: Arial, Helvetica, sans-serif; }
+  .title { font-size: 25px; font-weight: 700; text-anchor: middle; }
+  .subtitle { font-size: 12px; text-anchor: middle; }
+  .system-title { font-size: 16px; font-weight: 700; text-anchor: middle; }
+  .group-title { font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+  .uc-text { font-size: 10.5px; text-anchor: middle; dominant-baseline: middle; }
+  .main-text { font-size: 11px; font-weight: 700; }
+  .actor-text { font-size: 11px; font-weight: 700; text-anchor: middle; }
+  .relation-text { font-size: 8.5px; font-style: italic; text-anchor: middle; }
+  .note { font-size: 10px; }
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#000"/></marker></defs>
+<rect class="page" width="100%" height="100%"/>
+<text class="title" x="600" y="35">GuideGo MVP — Complete Use-Case Diagram</text>
+<text class="subtitle" x="600" y="56">Portrait orientation · monochrome · current interactive prototype scope</text>
+<rect class="boundary" x="145" y="105" width="900" height="3233" rx="4"/>
+<rect x="485" y="92" width="220" height="26" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text class="system-title" x="595" y="110">GuideGo MVP</text>
+
+<circle class="actor" cx="65" cy="230" r="17"/>
+<line class="actor" x1="65" y1="247" x2="65" y2="302"/>
+<line class="actor" x1="38" y1="268" x2="92" y2="268"/>
+<line class="actor" x1="65" y1="302" x2="40" y2="335"/>
+<line class="actor" x1="65" y1="302" x2="90" y2="335"/>
+<text class="actor-text" x="65" y="358">Tourist / Visitor</text>
+<path class="association" d="M92 278 H118 V351.0 H175"/>
+<path class="association" d="M92 278 H118 V722.0 H175"/>
+<path class="association" d="M92 278 H118 V1151.0 H175"/>
+<path class="association" d="M92 278 H118 V1580.0 H175"/>
+<path class="association" d="M92 278 H118 V2009.0 H175"/>
+<path class="association" d="M92 278 H118 V2554.0 H175"/>
+<path class="association" d="M92 278 H118 V3070.0 H175"/>
+<circle class="actor" cx="1135" cy="365" r="17"/>
+<line class="actor" x1="1135" y1="382" x2="1135" y2="437"/>
+<line class="actor" x1="1108" y1="403" x2="1162" y2="403"/>
+<line class="actor" x1="1135" y1="437" x2="1110" y2="470"/>
+<line class="actor" x1="1135" y1="437" x2="1160" y2="470"/>
+<text class="actor-text" x="1135" y="493">Simulated Services</text>
+<text class="actor-text" x="1135" y="508">Google · AI · Map</text>
+<path class="association" d="M1108 413 H1080 V351.0 H425"/>
+<path class="association" d="M1108 413 H1068 V2009.0 H425"/>
+<circle class="actor" cx="1135" cy="2396" r="17"/>
+<line class="actor" x1="1135" y1="2413" x2="1135" y2="2468"/>
+<line class="actor" x1="1108" y1="2434" x2="1162" y2="2434"/>
+<line class="actor" x1="1135" y1="2468" x2="1110" y2="2501"/>
+<line class="actor" x1="1135" y1="2468" x2="1160" y2="2501"/>
+<text class="actor-text" x="1135" y="2524">Local Guide</text>
+<path class="association" d="M1108 2444 H1075 V2009.0 H425"/>
+<path class="association" d="M1108 2444 H1062 V2554.0 H425"/>
+<rect class="group" x="175" y="150" width="840" height="382" rx="3"/>
+<rect x="190" y="142" width="147" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="155">ACCOUNT AND SESSION</text>
+<ellipse class="main-usecase" cx="300" cy="351.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="351.0">Access GuideGo</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 208, 488 208"/>
+<text class="relation-text" x="456.5" y="276.5">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="208" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="208">View splash screen</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 208, 723 208"/>
+<ellipse class="usecase" cx="835" cy="208" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="208">Register account</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 266, 488 266"/>
+<ellipse class="usecase" cx="600" cy="266" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="259">Accept terms and</text>
+<text class="uc-text" x="600" y="273">conditions</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 266, 723 266"/>
+<ellipse class="usecase" cx="835" cy="266" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="266">Log in</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 324, 488 324"/>
+<ellipse class="usecase" cx="600" cy="324" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="324">Show or hide password</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 324, 723 324"/>
+<ellipse class="usecase" cx="835" cy="324" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="324">Request password recovery</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 382, 488 382"/>
+<ellipse class="usecase" cx="600" cy="382" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="382">Continue with Google</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 382, 723 382"/>
+<ellipse class="usecase" cx="835" cy="382" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="382">Log out</text>
+<path class="include" d="M425 351.0 C470 351.0, 450 440, 488 440"/>
+<ellipse class="usecase" cx="600" cy="440" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="440">Confirm or cancel logout</text>
+<rect class="group" x="175" y="550" width="840" height="324" rx="3"/>
+<rect x="190" y="542" width="204" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="555">HOME AND PRIMARY NAVIGATION</text>
+<ellipse class="main-usecase" cx="300" cy="722.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="722.0">Use Home Dashboard</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 608, 488 608"/>
+<text class="relation-text" x="456.5" y="662.0">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="608" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="601">View current Cantilan</text>
+<text class="uc-text" x="600" y="615">location</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 608, 723 608"/>
+<ellipse class="usecase" cx="835" cy="608" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="608">Search GuideGo content</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 666, 488 666"/>
+<ellipse class="usecase" cx="600" cy="666" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="659">View featured</text>
+<text class="uc-text" x="600" y="673">destinations</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 666, 723 666"/>
+<ellipse class="usecase" cx="835" cy="666" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="666">View recommendations</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 724, 488 724"/>
+<ellipse class="usecase" cx="600" cy="724" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="724">Open category shortcut</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 724, 723 724"/>
+<ellipse class="usecase" cx="835" cy="724" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="717">View notifications</text>
+<text class="uc-text" x="835" y="731">indicator</text>
+<path class="include" d="M425 722.0 C470 722.0, 450 782, 488 782"/>
+<ellipse class="usecase" cx="600" cy="782" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="775">Navigate with fixed</text>
+<text class="uc-text" x="600" y="789">bottom bar</text>
+<rect class="group" x="175" y="892" width="840" height="498" rx="3"/>
+<rect x="190" y="884" width="289" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="897">TOURIST SPOTS AND DESTINATION DISCOVERY</text>
+<ellipse class="main-usecase" cx="300" cy="1151.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="1151.0">Explore Tourist Spots</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 950, 488 950"/>
+<text class="relation-text" x="456.5" y="1047.5">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="950" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="936">Filter All Spots,</text>
+<text class="uc-text" x="600" y="950">Beaches, Islands, Nature,</text>
+<text class="uc-text" x="600" y="964">Cultural, or Rivers</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 950, 723 950"/>
+<ellipse class="usecase" cx="835" cy="950" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="950">Switch list or map view</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1008, 488 1008"/>
+<ellipse class="usecase" cx="600" cy="1008" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1008">Browse destination cards</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1008, 723 1008"/>
+<ellipse class="usecase" cx="835" cy="1008" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1008">View destination details</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1066, 488 1066"/>
+<ellipse class="usecase" cx="600" cy="1066" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1066">View destination photos</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1066, 723 1066"/>
+<ellipse class="usecase" cx="835" cy="1066" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1059">View location, distance,</text>
+<text class="uc-text" x="835" y="1073">and rating</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1124, 488 1124"/>
+<ellipse class="usecase" cx="600" cy="1124" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1117">View description and</text>
+<text class="uc-text" x="600" y="1131">visitor tips</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1124, 723 1124"/>
+<ellipse class="usecase" cx="835" cy="1124" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1117">View travel and</text>
+<text class="uc-text" x="835" y="1131">recommended visit time</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1182, 488 1182"/>
+<ellipse class="usecase" cx="600" cy="1182" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1182">View available activities</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1182, 723 1182"/>
+<ellipse class="usecase" cx="835" cy="1182" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1182">View related food</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1240, 488 1240"/>
+<ellipse class="usecase" cx="600" cy="1240" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1233">View available local</text>
+<text class="uc-text" x="600" y="1247">guides</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1240, 723 1240"/>
+<ellipse class="usecase" cx="835" cy="1240" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1240">Favorite a destination</text>
+<path class="include" d="M425 1151.0 C470 1151.0, 450 1298, 488 1298"/>
+<ellipse class="usecase" cx="600" cy="1298" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1298">Get directions</text>
+<rect class="group" x="175" y="1408" width="840" height="324" rx="3"/>
+<rect x="190" y="1400" width="190" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="1413">LOCAL FOOD AND ACTIVITIES</text>
+<ellipse class="main-usecase" cx="300" cy="1580.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="1580.0">Explore Food &amp; Activities</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1466, 488 1466"/>
+<text class="relation-text" x="456.5" y="1520.0">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="1466" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1459">Browse and filter local</text>
+<text class="uc-text" x="600" y="1473">food</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1466, 723 1466"/>
+<ellipse class="usecase" cx="835" cy="1466" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1466">View food details</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1524, 488 1524"/>
+<ellipse class="usecase" cx="600" cy="1524" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1517">View dish price, rating,</text>
+<text class="uc-text" x="600" y="1531">and place</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1524, 723 1524"/>
+<ellipse class="usecase" cx="835" cy="1524" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1524">Show food location on map</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1582, 488 1582"/>
+<ellipse class="usecase" cx="600" cy="1582" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1575">Browse and filter</text>
+<text class="uc-text" x="600" y="1589">activities</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1582, 723 1582"/>
+<ellipse class="usecase" cx="835" cy="1582" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1582">View activity details</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1640, 488 1640"/>
+<ellipse class="usecase" cx="600" cy="1640" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1626">View duration,</text>
+<text class="uc-text" x="600" y="1640">difficulty, and what to</text>
+<text class="uc-text" x="600" y="1654">bring</text>
+<path class="include" d="M425 1580.0 C470 1580.0, 450 1640, 723 1640"/>
+<ellipse class="usecase" cx="835" cy="1640" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1633">Find a guide for an</text>
+<text class="uc-text" x="835" y="1647">activity</text>
+<rect class="group" x="175" y="1750" width="840" height="498" rx="3"/>
+<rect x="190" y="1742" width="225" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="1755">MAP, GUIDES, AND AI ASSISTANCE</text>
+<ellipse class="main-usecase" cx="300" cy="2009.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="2009.0">Plan with Local Tools</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1808, 488 1808"/>
+<text class="relation-text" x="456.5" y="1905.5">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="1808" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1808">Explore Cantilan map</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1808, 723 1808"/>
+<ellipse class="usecase" cx="835" cy="1808" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1808">Search and filter the map</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1866, 488 1866"/>
+<ellipse class="usecase" cx="600" cy="1866" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1852">View spot, food,</text>
+<text class="uc-text" x="600" y="1866">activity, and guide</text>
+<text class="uc-text" x="600" y="1880">markers</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1866, 723 1866"/>
+<ellipse class="usecase" cx="835" cy="1866" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1859">View destination map</text>
+<text class="uc-text" x="835" y="1873">preview</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1924, 488 1924"/>
+<ellipse class="usecase" cx="600" cy="1924" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1924">Find local guides</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1924, 723 1924"/>
+<ellipse class="usecase" cx="835" cy="1924" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1924">Search and filter guides</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1982, 488 1982"/>
+<ellipse class="usecase" cx="600" cy="1982" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="1982">View guide profile</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 1982, 723 1982"/>
+<ellipse class="usecase" cx="835" cy="1982" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="1968">View guide verification,</text>
+<text class="uc-text" x="835" y="1982">rating, languages, and</text>
+<text class="uc-text" x="835" y="1996">specialty</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 2040, 488 2040"/>
+<ellipse class="usecase" cx="600" cy="2040" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2033">View guide tours and</text>
+<text class="uc-text" x="600" y="2047">reviews</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 2040, 723 2040"/>
+<ellipse class="usecase" cx="835" cy="2040" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2040">Use GuideGo AI</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 2098, 488 2098"/>
+<ellipse class="usecase" cx="600" cy="2098" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2098">Send AI travel question</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 2098, 723 2098"/>
+<ellipse class="usecase" cx="835" cy="2098" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2098">Use suggested AI prompt</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 2156, 488 2156"/>
+<ellipse class="usecase" cx="600" cy="2156" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2149">Receive travel</text>
+<text class="uc-text" x="600" y="2163">recommendations</text>
+<path class="include" d="M425 2009.0 C470 2009.0, 450 2156, 723 2156"/>
+<ellipse class="usecase" cx="835" cy="2156" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2156">Open AI recommendation</text>
+<rect class="group" x="175" y="2266" width="840" height="556" rx="3"/>
+<rect x="190" y="2258" width="232" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="2271">BOOKING AND GUIDE COMMUNICATION</text>
+<ellipse class="main-usecase" cx="300" cy="2554.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="2554.0">Book &amp; Communicate</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2324, 488 2324"/>
+<text class="relation-text" x="456.5" y="2436.0">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="2324" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2324">Select a guide and tour</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2324, 723 2324"/>
+<ellipse class="usecase" cx="835" cy="2324" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2324">Select date and time</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2382, 488 2382"/>
+<ellipse class="usecase" cx="600" cy="2382" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2382">Set number of guests</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2382, 723 2382"/>
+<ellipse class="usecase" cx="835" cy="2382" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2382">Add special request</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2440, 488 2440"/>
+<ellipse class="usecase" cx="600" cy="2440" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2433">Review price and service</text>
+<text class="uc-text" x="600" y="2447">fee</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2440, 723 2440"/>
+<ellipse class="usecase" cx="835" cy="2440" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2440">Confirm booking</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2498, 488 2498"/>
+<ellipse class="usecase" cx="600" cy="2498" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2498">View booking confirmation</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2498, 723 2498"/>
+<ellipse class="usecase" cx="835" cy="2498" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2491">View reference and tour</text>
+<text class="uc-text" x="835" y="2505">summary</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2556, 488 2556"/>
+<ellipse class="usecase" cx="600" cy="2556" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2556">Chat with local guide</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2556, 723 2556"/>
+<ellipse class="usecase" cx="835" cy="2556" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2556">Send guide message</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2614, 488 2614"/>
+<ellipse class="usecase" cx="600" cy="2614" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2607">Use attachment or</text>
+<text class="uc-text" x="600" y="2621">location controls</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2614, 723 2614"/>
+<ellipse class="usecase" cx="835" cy="2614" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2607">View upcoming tour in</text>
+<text class="uc-text" x="835" y="2621">chat</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2672, 488 2672"/>
+<ellipse class="usecase" cx="600" cy="2672" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2672">Manage my bookings</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2672, 723 2672"/>
+<ellipse class="usecase" cx="835" cy="2672" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2665">View upcoming, completed,</text>
+<text class="uc-text" x="835" y="2679">or cancelled bookings</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2730, 488 2730"/>
+<ellipse class="usecase" cx="600" cy="2730" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2730">View booking details</text>
+<path class="include" d="M425 2554.0 C470 2554.0, 450 2730, 723 2730"/>
+<ellipse class="usecase" cx="835" cy="2730" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2723">Leave review for</text>
+<text class="uc-text" x="835" y="2737">completed booking</text>
+<rect class="group" x="175" y="2840" width="840" height="440" rx="3"/>
+<rect x="190" y="2832" width="197" height="19" fill="#fff"/>
+<text class="group-title" x="198" y="2845">FAVORITES AND USER PROFILE</text>
+<ellipse class="main-usecase" cx="300" cy="3070.0" rx="125" ry="38"/>
+<text class="uc-text" x="300" y="3070.0">Manage Personal Travel Space</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 2898, 488 2898"/>
+<text class="relation-text" x="456.5" y="2981.0">«include / extend»</text>
+<ellipse class="usecase" cx="600" cy="2898" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2898">Manage favorites</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 2898, 723 2898"/>
+<ellipse class="usecase" cx="835" cy="2898" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2884">Filter favorite spots,</text>
+<text class="uc-text" x="835" y="2898">food, activities, or</text>
+<text class="uc-text" x="835" y="2912">guides</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 2956, 488 2956"/>
+<ellipse class="usecase" cx="600" cy="2956" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="2956">Open favorite item</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 2956, 723 2956"/>
+<ellipse class="usecase" cx="835" cy="2956" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="2956">View personal information</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3014, 488 3014"/>
+<ellipse class="usecase" cx="600" cy="3014" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="3014">Edit profile</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3014, 723 3014"/>
+<ellipse class="usecase" cx="835" cy="3014" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="3014">Open My Bookings</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3072, 488 3072"/>
+<ellipse class="usecase" cx="600" cy="3072" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="3072">Open Favorites</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3072, 723 3072"/>
+<ellipse class="usecase" cx="835" cy="3072" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="3072">View notifications</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3130, 488 3130"/>
+<ellipse class="usecase" cx="600" cy="3130" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="3130">Open settings</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3130, 723 3130"/>
+<ellipse class="usecase" cx="835" cy="3130" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="3130">Open Help and Support</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3188, 488 3188"/>
+<ellipse class="usecase" cx="600" cy="3188" rx="112" ry="24"/>
+<text class="uc-text" x="600" y="3181">View About GuideGo and</text>
+<text class="uc-text" x="600" y="3195">app version</text>
+<path class="include" d="M425 3070.0 C470 3070.0, 450 3188, 723 3188"/>
+<ellipse class="usecase" cx="835" cy="3188" rx="112" ry="24"/>
+<text class="uc-text" x="835" y="3188">Log out from profile</text>
+<rect x="145" y="3376" width="900" height="94" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text class="note" x="165" y="3396" font-weight="700">LEGEND AND SCOPE</text>
+<line class="association" x1="165" y1="3416" x2="225" y2="3416"/><text class="note" x="238" y="3420">Actor association</text>
+<line class="include" x1="390" y1="3416" x2="450" y2="3416"/><text class="note" x="463" y="3420">Included or extended behavior</text>
+<text class="note" x="165" y="3444">Prototype limitation: authentication, Google sign-in, AI, maps, messaging, notifications, payment, and data persistence are simulated.</text>
+<text class="note" x="165" y="3460">The local-guide actor represents the guide’s participation in profiles, booking, and chat; a separate guide portal is not part of this MVP.</text>
+</svg>
